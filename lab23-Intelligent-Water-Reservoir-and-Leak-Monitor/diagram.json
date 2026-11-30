@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Альона Павлівна Груєва",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 48, "left": -130, "attrs": {} },
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 54, "left": 60, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -110, "left": -70, "attrs": { "distance": "110" } },
+    { "type": "wokwi-led", "id": "led1", "top": -80, "left": 230, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -15, "left": 216, "rotate": 270, "attrs": { "value": "220" } },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 60, "left": 740, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "bb1:tp.1", "red", [ "h28.8", "v-19.2" ] ],
+    [ "esp:GND.1", "bb1:tn.1", "black", [ "h19.2", "v-38.4" ] ],
+    [ "bb1:tp.50", "bb1:bp.50", "red", [ "h47.2", "v174" ] ],
+    [ "bb1:tn.50", "bb1:bn.50", "black", [ "v-0.1", "h37.6", "v174.1" ] ],
+    [ "ultrasonic1:VCC", "bb1:tp.3", "red", [ "v28.8", "h134.4" ] ],
+    [ "ultrasonic1:GND", "bb1:tn.4", "black", [ "v0" ] ],
+    [ "esp:5", "ultrasonic1:TRIG", "cyan", [ "h19.2", "v-134.4" ] ],
+    [ "esp:18", "ultrasonic1:ECHO", "purple", [ "h28.8", "v-153.6" ] ],
+    [ "esp:23", "r1:1", "orange", [ "h38.4", "v-57.6", "h192" ] ],
+    [ "r1:2", "led1:A", "orange", [ "v0" ] ],
+    [ "led1:C", "bb1:tn.15", "black", [ "v0" ] ],
+    [ "relay1:VCC", "bb1:tp.47", "red", [ "h0" ] ],
+    [ "relay1:GND", "bb1:tn.46", "black", [ "h0" ] ],
+    [ "esp:19", "relay1:IN", "blue", [ "h48", "v-76.8", "h681.6", "v96" ] ]
+  ],
+  "dependencies": {}
+}

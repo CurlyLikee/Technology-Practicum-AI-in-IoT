@@ -28,3 +28,4 @@
 | 20 | Лабораторна робота 20. Малий бізнес, ч.1 (збір даних/черга + AI-звіти) | [lab20-Intelligent-Customer-Queue-and-Traffic-Forecaster](./lab20-Intelligent-Customer-Queue-and-Traffic-Forecaster/) |
 | 21 | Лабораторна робота 21. Малий бізнес, ч.2 (керування/розклади + AI) | [lab21-Intelligent-Customer-Queue-and-Traffic-Forecaster](./lab21-Intelligent-Customer-Queue-and-Traffic-Forecaster/) |
 | 22 | Лабораторна робота 22. Вільна тема, ч.1 (концепт + макет + AI) | [lab22-Intelligent-Water-Reservoir-and-Leak-Monitor](./lab22-Intelligent-Water-Reservoir-and-Leak-Monitor/) |
+| 23 | Лабораторна робота 23. Вільна тема, ч.2 (MVP + AI-інтеграція) | [lab23-Intelligent-Water-Reservoir-and-Leak-Monitor](./lab23-Intelligent-Water-Reservoir-and-Leak-Monitor/) |
