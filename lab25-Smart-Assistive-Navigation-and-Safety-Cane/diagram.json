@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "author": "Альона Павлівна Груєва",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 48, "left": -130, "attrs": {} },
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 54, "left": 60, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -115, "left": -75, "attrs": { "distance": "240" } },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr1", "top": -115, "left": 140, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -110, "left": 330, "attrs": { "volume": "0.1" } },
+    { "type": "wokwi-led", "id": "led1", "top": -80, "left": 460, "attrs": { "color": "white" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -15, "left": 446, "rotate": 270, "attrs": { "value": "220" } },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 270,
+      "left": 240,
+      "rotate": 270,
+      "attrs": { "color": "red", "label": "SOS" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "bb1:tp.1", "red", [ "h28.8", "v-19.2" ] ],
+    [ "esp:GND.1", "bb1:tn.1", "black", [ "h19.2", "v-38.4" ] ],
+    [ "bb1:tp.50", "bb1:bp.50", "red", [ "h47.2", "v174" ] ],
+    [ "bb1:tn.50", "bb1:bn.50", "black", [ "v-0.1", "h37.6", "v174.1" ] ],
+    [ "ultrasonic1:VCC", "bb1:tp.3", "red", [ "v28.8", "h134.4" ] ],
+    [ "ultrasonic1:GND", "bb1:tn.4", "black", [ "v0" ] ],
+    [ "esp:5", "ultrasonic1:TRIG", "cyan", [ "h19.2", "v-134.4" ] ],
+    [ "esp:18", "ultrasonic1:ECHO", "purple", [ "h28.8", "v-153.6" ] ],
+    [ "ldr1:VCC", "bb1:tp.10", "red", [ "v0" ] ],
+    [ "ldr1:GND", "bb1:tn.11", "black", [ "v0" ] ],
+    [ "ldr1:AO", "esp:34", "gold", [ "h19.2", "v172.8", "h-345.6" ] ],
+    [ "esp:25", "bz1:2", "green", [ "h-28.8", "v-192", "h489.6" ] ],
+    [ "bz1:1", "bb1:tn.26", "black", [ "v0" ] ],
+    [ "esp:23", "r1:1", "blue", [ "h38.4", "v-57.6", "h422.4" ] ],
+    [ "r1:2", "led1:A", "blue", [ "v0" ] ],
+    [ "led1:C", "bb1:tn.38", "black", [ "v0" ] ],
+    [ "esp:19", "btn1:1.l", "orange", [ "h38.4", "v124.8", "h182.4" ] ],
+    [ "btn1:2.l", "bb1:bn.16", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

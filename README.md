@@ -30,3 +30,4 @@
 | 22 | Лабораторна робота 22. Вільна тема, ч.1 (концепт + макет + AI) | [lab22-Intelligent-Water-Reservoir-and-Leak-Monitor](./lab22-Intelligent-Water-Reservoir-and-Leak-Monitor/) |
 | 23 | Лабораторна робота 23. Вільна тема, ч.2 (MVP + AI-інтеграція) | [lab23-Intelligent-Water-Reservoir-and-Leak-Monitor](./lab23-Intelligent-Water-Reservoir-and-Leak-Monitor/) |
 | 24 | Лабораторна робота 24. Подарунок (нічник/рамка/муз.скринька + AI-ефекти) | [lab24-Adaptive-Ambient-Nightlight-and-Lullaby-Companion](./lab24-Adaptive-Ambient-Nightlight-and-Lullaby-Companion/) |
+| 25 | Лабораторна робота 25. Асистивні технології (тростина/сигналізатор + AI) | [lab25-Smart-Assistive-Navigation-and-Safety-Cane](./lab25-Smart-Assistive-Navigation-and-Safety-Cane/) |
