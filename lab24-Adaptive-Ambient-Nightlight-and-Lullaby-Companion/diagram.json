@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "author": "Альона Павлівна Груєва",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 48, "left": -130, "attrs": {} },
+    { "type": "wokwi-breadboard", "id": "bb1", "top": 54, "left": 60, "attrs": {} },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr1", "top": -115, "left": -75, "attrs": {} },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -110, "left": 180, "attrs": { "volume": "0.1" } },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 270,
+      "left": 240,
+      "rotate": 270,
+      "attrs": { "color": "blue", "label": "Theme" }
+    },
+    {
+      "type": "wokwi-led-ring",
+      "id": "ring1",
+      "top": -30,
+      "left": 740,
+      "attrs": { "pixels": "16" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "bb1:tp.1", "red", [ "h28.8", "v-19.2" ] ],
+    [ "esp:GND.1", "bb1:tn.1", "black", [ "h19.2", "v-38.4" ] ],
+    [ "bb1:tp.50", "bb1:bp.50", "red", [ "h47.2", "v174" ] ],
+    [ "bb1:tn.50", "bb1:bn.50", "black", [ "v-0.1", "h37.6", "v174.1" ] ],
+    [ "ldr1:VCC", "bb1:tp.3", "red", [ "h28.8", "v163.2" ] ],
+    [ "ldr1:GND", "bb1:tn.4", "black", [ "v0" ] ],
+    [ "ldr1:AO", "esp:34", "gold", [ "h19.2", "v153.6", "h-153.6" ] ],
+    [ "esp:27", "bz1:2", "purple", [ "h-28.8", "v-134.4", "h326.4" ] ],
+    [ "bz1:1", "bb1:tn.11", "black", [ "v0" ] ],
+    [ "esp:18", "btn1:1.l", "cyan", [ "h38.4", "v124.8", "h182.4" ] ],
+    [ "btn1:2.l", "bb1:bn.16", "black", [ "v0" ] ],
+    [ "ring1:VCC", "bb1:tp.47", "red", [ "h0" ] ],
+    [ "ring1:GND", "bb1:tn.46", "black", [ "h0" ] ],
+    [ "esp:15", "ring1:DIN", "green", [ "h48", "v-96", "h681.6" ] ]
+  ],
+  "dependencies": {}
+}
